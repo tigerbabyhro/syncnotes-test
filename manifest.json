@@ -1,0 +1,15 @@
+{
+  "short_name": "SyncNotes",
+  "name": "SyncNotes Sticky Board & Table",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
